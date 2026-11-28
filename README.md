@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer and Researcher with 5+ years of experience**, specializing in enterprise backend development, distributed systems, and cloud-native applications.
+I'm a **Software Engineer and Researcher with 6+ years of experience**, specializing in enterprise backend development, distributed systems, and cloud-native applications.
 
 My professional experience includes developing and maintaining software in the **financial services, insurance, and pensions domains**, using **C#, ASP.NET Core, SQL, APIs, and enterprise integration technologies**.
 
